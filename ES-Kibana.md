@@ -71,9 +71,11 @@ The higher the boost factor, the more relevant the term will be.
 ## 2.1 Key Concept 
 
 Open an index  
-Click 'Discover', we can see all data (field, value, field type) in this index.  
-
-Click 'Management' and then 'index patterns', we can see all fields and associated types.  
+Click 'Discover', we can see all data (field, value, field type) in this index.   
+search box：查询语句  
+show dates: select 时间区间    
+![search bar](https://github.com/juanchencs/images/blob/main/kibana1.PNG)  
+Click 'Management' and then 'index patterns', we can see all fields and associated types.   
 
 
 Management---index patterns---create index pattern---define index pattern---next step---create index pattern---
