@@ -1,4 +1,8 @@
 # 1 Query Language
+
+# 2 Data Visualisation
+
+# 1 Query Language
 ## 1.1 Key Concept   
 A record includes multiple fields (field name, field value)    
 
