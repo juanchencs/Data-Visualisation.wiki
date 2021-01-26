@@ -7,7 +7,9 @@
 page: 18、content:"sport"  
 
 ## 1.1 Key Concept   
-A record includes multiple fields (field name, field value)    
+An index just like a table in SQLServer.
+An index includes multiple fields (field name, field value).
+ 
 
 ## 1.2 Wildcard Searches （通配符）   
 * ? looks for the single character     
@@ -66,4 +68,13 @@ The higher the boost factor, the more relevant the term will be.
 # 2 Query Language
 ## 2.1 Key Concept 
 
+Open an index  
+Click 'Discover', we can see all data (field, value, field type) in this index.  
+
+Click 'Management' and then 'index patterns', we can see all fields and associated types.  
+
+
+Management---index patterns---create index pattern---define index pattern---next step---create index pattern---
+ 
+ 
  
