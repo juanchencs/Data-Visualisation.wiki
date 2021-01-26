@@ -17,6 +17,8 @@ An index includes multiple fields (field name, field value).
 * \* looks for 0 or more characters    
 `*ja*e `   
 
+
+
 ## 1.3 Boolean Operators (AND, +, OR, NOT, -, >)      
 * muscle和easy必须同时存在  
 `muscle AND easy`  
